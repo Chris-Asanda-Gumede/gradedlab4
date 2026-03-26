@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Freedom Fighter</title>
+  <script src="freedom_fighter.js" defer></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    #pics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    #pics div {
+      text-align: center;
+    }
+
+    img.mandela {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      cursor: pointer;
+      border: 3px solid transparent;
+      display: block;
+    }
+
+    img.mandela:hover {
+      opacity: 0.85;
+    }
+
+    #favorites {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      min-height: 120px;
+      margin-top: 15px;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    #actions {
+      margin-top: 15px;
+    }
+
+    #counter {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    #confirmation {
+      font-weight: bold;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+<h1>
+  <img class="mandela" src="mandela_head.jpg" alt="Mandela" style="width:50px;height:50px;" /> Freedom Fighter Pics!
+</h1>
+
+<div id="pics">
+  <img class="mandela" src="mandela1.jpg" alt="Nelson Mandela - Photo 1" />
+  <img class="mandela" src="mandela2.jpg" alt="Nelson Mandela - Photo 2" />
+  <img class="mandela" src="mandela3.jpg" alt="Nelson Mandela - Photo 3" />
+  <img class="mandela" src="mandela4.jpg" alt="Nelson Mandela - Photo 4" />
+  <img class="mandela" src="mandela5.jpg" alt="Nelson Mandela - Photo 5" />
+  <img class="mandela" src="mandela6.jpg" alt="Nelson Mandela - Photo 6" />
+</div>
+
+<p>Click a picture to move it to the favorites.</p>
+
+<fieldset id="favorites" class="mandela">
+  <legend>Favorite photos:</legend>
+</fieldset>
+
+<ul id="actions"></ul>
+
+</body>
+</html>
